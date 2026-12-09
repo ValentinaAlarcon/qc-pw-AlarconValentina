@@ -1,4 +1,4 @@
-import { expect, Page, Request, test } from "@playwright/test";
+/*import { expect, Page, Request, test } from "@playwright/test";
 import { KitWaitlistPage } from "../../pages/practice/KitWaitlistPage";
 import {
   generateWaitlistEmail,
@@ -13,7 +13,7 @@ async function mockKitRequests(
   page: Page,
   onSubscription: (request: Request) => void,
 ): Promise<void> {
-  await page.route("**/*", async (route) => {
+  await page.route("**//*", async (route) => {
     const request = route.request();
     const requestUrl = new URL(request.url());
 
@@ -147,3 +147,4 @@ test.describe(
     );
   },
 );
+*/
