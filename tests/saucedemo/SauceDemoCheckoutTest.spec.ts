@@ -139,6 +139,7 @@ test.describe(
               await inventoryPage.addProductToCart(product);
             }
             await inventoryPage.openCart();
+            await cartPage.waitUntilLoaded();
             expect(await cartPage.getItemNames()).toEqual(scenario.products);
           });
 
